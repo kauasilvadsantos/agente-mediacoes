@@ -335,7 +335,7 @@ export function Casos({ m }: { m: Mediador }) {
                       {/* Interactive Explanation accordion */}
                       <div className="text-xs bg-white/60 p-3 rounded-lg border border-gray-100 text-gray-700 leading-relaxed font-normal">
                         <p className="font-semibold text-gray-800 flex items-center gap-1 mb-1">
-                          <BookOpen className="w-3.5 h-3.5 text-blue-600" /> Gatilhos Algorítmicos Aplicados:
+                          <BookOpen className="w-3.5 h-3.5 text-blue-600" /> Em que o texto se apoia:
                         </p>
                         {option.explanation}
                       </div>

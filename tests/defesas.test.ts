@@ -27,6 +27,11 @@ test("a reserva cita o SKU e respeita o limite", () => {
   }
 });
 
+test("relato com ponto final não gera ponto dobrado", () => {
+  const { options } = opcoesDeReserva("COLETA", "EX-001", "", "Veio outro objeto na caixa.");
+  for (const o of options) assert.ok(!o.text.includes(".."));
+});
+
 test("o pedido proíbe inventar fatos", () => {
   assert.match(montarPedido({ logisticsType: "FULL", sku: "EX-001", sellerDefenses: "x" }), /Não invente fatos/);
 });

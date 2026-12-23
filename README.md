@@ -4,6 +4,8 @@
 
 Escreve rascunhos de defesa para devoluções contestadas em marketplace. Quem atende conta o que chegou, recebe três opções, revisa e envia. Feito para o pós-venda da Z4 Auto Peças.
 
+![O caso de um lado e os rascunhos do outro, com dados de exemplo e os textos de reserva](docs/caso.webp)
+
 **Nesta página:** [o problema](#o-problema) · [o que faz](#o-que-faz) · [como funciona](#como-funciona) · [decisões](#decisões) · [instalar e usar](#instalar-e-usar) · [organização](#organização-do-código) · [testes](#testes) · [segurança](#segurança)
 
 ## O problema
@@ -116,4 +118,6 @@ tests/defesas.test.ts   limite, contagem e reserva
 
 ---
 
-Desenvolvido por Kauã Silva Santos com React, TypeScript, Express, Tailwind e Google Gemini
+Desenvolvido por [Kauã Silva Santos](https://kauasilvadsantos.github.io/portfolio/#mediacoes) com React, TypeScript, Express, Tailwind e Google Gemini
+
+[Portfólio](https://kauasilvadsantos.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-santos-730109321/) · [Outros projetos](https://github.com/kauasilvadsantos)

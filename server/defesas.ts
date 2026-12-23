@@ -82,7 +82,7 @@ export const opcoesDeReserva = (
 ) => {
   const isColeta = logisticsType === "COLETA";
   
-  const cleanDefense = sellerDefenses.replace(/['"“”]/g, "").trim();
+  const cleanDefense = sellerDefenses.replace(/['"“”]/g, "").trim().replace(/[.\s]+$/, ""); // o texto já põe o ponto final
   const shortDefense = cleanDefense.length > 50 ? cleanDefense.slice(0, 47) + "..." : cleanDefense;
 
   // Option 1: Defesa Total - Negativa Firme Baseada na Defesa e SKU
